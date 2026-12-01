@@ -31,7 +31,7 @@ public:
         if(low>=high) return;
         int mid = (low+high)/2;
         mergeSort(nums,low,mid);
-        mergeSort(nums,mid+1,high);
+        mergeSort(nums,mid+1,high); // after sorting both the left and right the next step is the merge so we will merge both of them in the next step.
         merge(nums,low,mid,high);
 
     }
